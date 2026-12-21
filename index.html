@@ -395,6 +395,26 @@ nav.top .menuSheet .w{grid-template-columns:1fr}
  <p class="note" style="margin-top:14px">Fonte: Portal da Transparência do Governo Federal (CGU) e Transferegov.</p>
 </div></section>
 
+ <section class="s" id="conferir"><div class="w">
+ <div class="head rv"><span class="eyebrow">Não acredite, confira</span><h2>Como conferir qualquer número.</h2><p class="lead">Todo número deste painel vem de um registro oficial que qualquer pessoa pode abrir. Quem disser que é mentira pode conferir aqui.</p><p style="margin-top:12px;font-size:16px"><b>Encontrou inconsistência nos dados?</b> Envie um e-mail para <a href="mailto:girlsbreakthesystem@gmail.com">girlsbreakthesystem@gmail.com</a>.</p></div>
+ <div class="steps rv">
+  <div><b><i>1</i>Abra o portal</b>Entre no <a href="https://webapp1-campolimpopaulista.cidade360.cloud/pronimtb/index.asp">Portal da Transparência da prefeitura</a>.</div>
+  <div><b><i>2</i>Escolha o ano</b>Abra <a href="https://webapp1-campolimpopaulista.cidade360.cloud/pronimtb/index.asp?acao=3&amp;item=4">Classificação Institucional</a>, marque de 01/01 a 31/12 do ano e clique em "Gerar". O portal pede para confirmar que você não é um robô.</div>
+  <div><b><i>3</i>Abra o empenho</b>Digite o ano e o número do empenho abaixo e abra o link. Se a página vier vazia, repita o passo 2 com o mesmo ano.</div>
+  <div><b><i>4</i>Compare</b>Veja a data de emissão, os valores e a parte "Pagamentos", com a data e o histórico de cada pagamento.</div>
+ </div>
+ <form id="emF" class="toolbar rv" style="align-items:flex-end">
+  <label class="lbl">Ano<br><select id="emA" class="f" style="width:120px"><option>2025</option><option>2026</option><option>2024</option></select></label>
+  <label class="lbl">Número do empenho<br><input id="emN" class="f" inputmode="numeric" pattern="[0-9]*" placeholder="Ex.: 3248" style="width:180px"></label>
+  <button type="submit" class="plain" style="margin:0">Montar o link</button>
+  <span id="emOut" style="flex-basis:100%"></span>
+ </form>
+ <h3 class="rv" style="margin-top:34px">Baixar os dados</h3>
+ <p class="rv" style="margin:8px 0 14px">As planilhas abrem no Excel, LibreOffice ou Google Planilhas (separador ponto e vírgula). Cada linha traz o link do empenho no portal. Nomes de pessoas físicas e de empresas individuais, inclusive os que aparecem dentro das descrições, foram trocados por "nome omitido".</p>
+ <div class="tw rv"><table class="stack" id="dlTab"></table></div>
+ <details class="acc rv"><summary>Como saber se uma planilha não foi alterada</summary><div><p>Cada arquivo tem um código de conferência (SHA-256). Se alguém mudar uma vírgula, o código muda. No Windows, abra o Prompt de Comando e digite <code>certutil -hashfile nome_do_arquivo SHA256</code>. No Mac ou no Linux, abra o Terminal e digite <code>shasum -a 256 nome_do_arquivo</code>. O resultado tem que ser igual ao da tabela. A lista também está no arquivo SHA256SUMS.txt.</p></div></details>
+ <details class="acc rv"><summary>Dicionário das contas públicas</summary><div><dl class="gl" id="gl"></dl></div></details>
+</div></section>
 <section class="s alt" id="fontes"><div class="w">
  <div class="head rv"><span class="eyebrow">Transparência</span><h2>Todas as fontes, com data de acesso.</h2><p style="margin-top:10px;font-size:16px">Todos os dados vêm de portais públicos de transparência, que a Lei de Acesso à Informação (Lei 12.527/2011, art. 8º) e a Lei de Responsabilidade Fiscal obrigam a prefeitura a manter abertos na internet. Qualquer pessoa pode consultá-los, sem cadastro. Nenhum dado foi obtido por meio sigiloso ou por pedido particular: tudo o que está aqui pode ser aberto de novo, nos mesmos endereços.</p></div>
  <div class="tw rv"><table class="stack" id="fonTab"></table></div>
